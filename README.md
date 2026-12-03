@@ -1,5 +1,7 @@
 # AST Visualizer
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-blue.svg)](https://www.typescriptlang.org/)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-brightgreen.svg)](https://github.com/workbuddy/ast-visualizer)
@@ -48,7 +50,7 @@ npm run build
 ### As a Library
 
 ```bash
-npm install ast-visualizer
+npm installNone github:zkzWilliamzhou/ast-visualizer
 ```
 
 ```typescript
