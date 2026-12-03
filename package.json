@@ -1,5 +1,5 @@
 {
-  "name": "ast-visualizer",
+  "name": "@zkzwilliamzhou/ast-visualizer",
   "version": "0.1.0",
   "description": "Interactive, browser-based AST visualization and exploration tool for JavaScript/TypeScript",
   "main": "dist/index.js",
